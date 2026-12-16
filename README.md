@@ -1,2 +1,2 @@
 # Kieran0403.github.io
-Portfolio website hosted using GitHub pages and a custom domain
+My portfolio can be accessed using this link www.kieranmckenna.dev
