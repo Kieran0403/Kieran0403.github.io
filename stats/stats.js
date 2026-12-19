@@ -60,7 +60,9 @@ async function load() {
     const busiest = s.daily.reduce((a, b) => (b.count > a.count ? b : a), { count: 0 });
     document.getElementById("busiest").textContent =
       busiest.count > 0 ? `${formatDay(busiest.day)} (${busiest.count})` : "–";
-    document.getElementById("top-source").textContent = s.referrers[0]?.name ?? "–";
+    // "(unknown)" is GoatCounter's label for direct visits; prefer a named source if there is one
+    const topSource = s.referrers.find((r) => r.name !== "(unknown)") ?? s.referrers[0];
+    document.getElementById("top-source").textContent = topSource?.name ?? "–";
 
     renderChart(s.daily);
     renderList("referrers", s.referrers);

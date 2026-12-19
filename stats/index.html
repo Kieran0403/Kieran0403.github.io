@@ -5,14 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="robots" content="noindex">
   <title>Site stats – Kieran McKenna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="stats.css">
 </head>
 <body>
+  <div class="bg" aria-hidden="true"></div>
+
   <main>
 
-    <header>
-      <h1>Site stats</h1>
+    <header class="hero">
+      <p class="eyebrow"><a href="/">← kieranmckenna.dev</a></p>
+      <h1>Site <span class="accent">stats</span></h1>
       <p class="subtitle">
         Visitors to <a href="/">kieranmckenna.dev</a> over the last <span id="range">30</span> days.
         Updated <span id="updated">…</span>.
@@ -20,15 +26,15 @@
     </header>
 
     <section class="tiles">
-      <div class="tile">
+      <div class="card tile">
         <span class="tile-label">Visitors</span>
         <span class="tile-value" id="visitors">–</span>
       </div>
-      <div class="tile">
+      <div class="card tile">
         <span class="tile-label">Busiest day</span>
         <span class="tile-value" id="busiest">–</span>
       </div>
-      <div class="tile">
+      <div class="card tile">
         <span class="tile-label">Top source</span>
         <span class="tile-value" id="top-source">–</span>
       </div>
@@ -36,33 +42,35 @@
 
     <section>
       <h2>Visitors per day</h2>
-      <div class="chart" id="chart"></div>
-      <div class="chart-axis"><span id="axis-start"></span><span id="axis-end"></span></div>
+      <div class="card">
+        <div class="chart" id="chart"></div>
+        <div class="chart-axis"><span id="axis-start"></span><span id="axis-end"></span></div>
+      </div>
     </section>
 
     <section>
       <h2>Where visitors came from</h2>
-      <ul class="bars" id="referrers"></ul>
+      <div class="card"><ul class="bars" id="referrers"></ul></div>
     </section>
 
     <section>
       <h2>Pages</h2>
-      <ul class="bars" id="pages"></ul>
+      <div class="card"><ul class="bars" id="pages"></ul></div>
     </section>
 
     <section>
       <h2>Countries</h2>
-      <ul class="bars" id="locations"></ul>
+      <div class="card"><ul class="bars" id="locations"></ul></div>
     </section>
 
     <section class="two-col">
       <div>
         <h2>Browsers</h2>
-        <ul class="bars" id="browsers"></ul>
+        <div class="card"><ul class="bars" id="browsers"></ul></div>
       </div>
       <div>
         <h2>Systems</h2>
-        <ul class="bars" id="systems"></ul>
+        <div class="card"><ul class="bars" id="systems"></ul></div>
       </div>
     </section>
 
