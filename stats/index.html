@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Site stats – Kieran McKenna</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="stats.css">
+</head>
+<body>
+  <main>
+
+    <header>
+      <h1>Site stats</h1>
+      <p class="subtitle">
+        Visitors to <a href="/">kieranmckenna.dev</a> over the last <span id="range">30</span> days.
+        Updated <span id="updated">…</span>.
+      </p>
+    </header>
+
+    <section class="tiles">
+      <div class="tile">
+        <span class="tile-label">Visitors</span>
+        <span class="tile-value" id="visitors">–</span>
+      </div>
+      <div class="tile">
+        <span class="tile-label">Busiest day</span>
+        <span class="tile-value" id="busiest">–</span>
+      </div>
+      <div class="tile">
+        <span class="tile-label">Top source</span>
+        <span class="tile-value" id="top-source">–</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Visitors per day</h2>
+      <div class="chart" id="chart"></div>
+      <div class="chart-axis"><span id="axis-start"></span><span id="axis-end"></span></div>
+    </section>
+
+    <section>
+      <h2>Where visitors came from</h2>
+      <ul class="bars" id="referrers"></ul>
+    </section>
+
+    <section>
+      <h2>Pages</h2>
+      <ul class="bars" id="pages"></ul>
+    </section>
+
+    <section>
+      <h2>Countries</h2>
+      <ul class="bars" id="locations"></ul>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Browsers</h2>
+        <ul class="bars" id="browsers"></ul>
+      </div>
+      <div>
+        <h2>Systems</h2>
+        <ul class="bars" id="systems"></ul>
+      </div>
+    </section>
+
+    <footer>
+      Data from GoatCounter, refreshed every 6 hours by a GitHub Action.
+    </footer>
+
+  </main>
+  <script src="stats.js"></script>
+</body>
+</html>
