@@ -22,7 +22,20 @@ jobs:
         env:
           GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
-        run: python scripts/fetch_stats.py
+        # Try up to 3 times, waiting 30s then 60s between attempts, before failing the run
+        run: |
+          for attempt in 1 2 3; do
+            if python scripts/fetch_stats.py; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              wait=$((attempt * 30))
+              echo "::warning::GoatCounter fetch failed (attempt $attempt of 3), retrying in ${wait}s"
+              sleep "$wait"
+            fi
+          done
+          echo "::error::GoatCounter fetch failed after 3 attempts"
+          exit 1
 
       - name: Commit if changed
         run: |
