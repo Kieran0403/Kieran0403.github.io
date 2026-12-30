@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T06:35:58Z",
+  "generated_at": "2026-12-30T23:47:34Z",
   "range_days": 30,
-  "visitors": 14,
+  "visitors": 15,
   "daily": [
     {
       "day": "2026-12-01",
@@ -121,20 +121,20 @@
     },
     {
       "day": "2026-12-30",
-      "count": 0
+      "count": 1
     }
   ],
   "pages": [
     {
       "name": "/",
       "title": "Kieran McKenna",
-      "count": 14
+      "count": 15
     }
   ],
   "referrers": [
     {
       "name": "(unknown)",
-      "count": 13
+      "count": 14
     },
     {
       "name": "LinkedIn",
@@ -148,7 +148,7 @@
     },
     {
       "name": "United Kingdom",
-      "count": 4
+      "count": 5
     }
   ],
   "browsers": [
@@ -158,7 +158,7 @@
     },
     {
       "name": "Safari",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Firefox",
@@ -171,12 +171,12 @@
       "count": 10
     },
     {
-      "name": "iOS",
+      "name": "macOS",
       "count": 2
     },
     {
-      "name": "macOS",
-      "count": 1
+      "name": "iOS",
+      "count": 2
     },
     {
       "name": "Linux",
